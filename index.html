@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - 2nd Year CS Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body class="bg-gradient">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#home" class="text-2xl font-bold text-gradient">Portfolio</a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-300 hover:text-white transition-colors active">Home</a>
+                    <a href="#about" class="nav-link text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="#skills" class="nav-link text-gray-300 hover:text-white transition-colors">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-300 hover:text-white transition-colors">Projects</a>
+                    <a href="#contact" class="nav-link text-gray-300 hover:text-white transition-colors">Contact</a>
+                </div>
+
+                <button id="menuBtn" class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="md:hidden hidden glass border-t border-white/10">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#home" class="block text-gray-300 hover:text-white transition-colors py-2">Home</a>
+                <a href="#about" class="block text-gray-300 hover:text-white transition-colors py-2">About</a>
+                <a href="#skills" class="block text-gray-300 hover:text-white transition-colors py-2">Skills</a>
+                <a href="#projects" class="block text-gray-300 hover:text-white transition-colors py-2">Projects</a>
+                <a href="#contact" class="block text-gray-300 hover:text-white transition-colors py-2">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div id="particles" class="absolute inset-0"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="fade-in">
+                <p class="text-cyan-400 font-semibold mb-4">Hello, I'm</p>
+                <h1 class="text-5xl md:text-7xl font-black mb-4">
+                    Lovely mae <span class="text-gradient">Limbanganon</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl text-gray-400 mb-6">2nd Year Computer Science Student</h2>
+                <p class="text-gray-400 text-lg mb-8 max-w-lg">
+                    Passionate coder, problem solver, and tech enthusiast building the future one line of code at a time.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="btn-primary px-8 py-4 rounded-full font-semibold text-white">
+                        <i class="fas fa-rocket mr-2"></i>View My Projects
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-6 mt-10">
+                    <a href="https://github.com/lovelymaelimbanganon-afk" class="text-gray-400 hover:text-cyan-400 text-2xl transition-colors">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://m.me/zanchiz.200326" class="text-gray-400 hover:text-cyan-400 text-2xl transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="mailto:lovelymaelimbanganon@gmail.com" class="text-gray-400 hover:text-cyan-400 text-2xl transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-center fade-in">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-full blur-3xl opacity-30"></div>
+                    <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-cyan-500/30 glow-cyan floating">
+                        <div class="w-full h-full bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
+                            <img src="image/lovely.jfif" alt="profile-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="absolute bottom-10 left-1/2 -translate-x-1/2 text-gray-400 animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-cyan-400 font-semibold mb-2">Get to Know Me</p>
+                <h2 class="text-4xl md:text-5xl font-bold">About <span class="text-gradient">Me</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="glass rounded-3xl p-8">
+                        <h3 class="text-2xl font-bold mb-4">My Journey</h3>
+                        <p class="text-gray-400 mb-6 leading-relaxed">
+                            I am a passionate Computer Science student who enjoys exploring the world of technology 
+                            and innovation. My journey in programming started with curiosity and has grown into a
+                             strong interest in developing websites, applications, and solving real-world problems 
+                             through code.
+                        </p>
+                        <p class="text-gray-400 mb-6 leading-relaxed">
+                            I am continuously learning different programming languages, software development 
+                            techniques, and modern technologies to improve my skills. I enjoy working on projects
+                             that challenge my creativity, logical thinking, and problem-solving abilities.
+                        </p>
+                        
+                    </div>
+                </div>
+
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-8">Education Timeline</h3>
+                    <div class="space-y-8">
+                        <div class="relative pl-8 border-l-2 border-cyan-500/50">
+                            <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500"></div>
+                            <p class="text-cyan-400 font-semibold">2025- Present</p>
+                            <h4 class="text-xl font-bold mt-1">Bachelor of Science of Computer science </h4>
+                            <p class="text-gray-400">North Easter Mindanao State University </p>
+                        </div>
+                        <div class="relative pl-8 border-l-2 border-cyan-500/50">
+                            <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500"></div>
+                            <p class="text-cyan-400 font-semibold">2023-2024</p>
+                            <h4 class="text-xl font-bold mt-1">Senior High School Diploma</h4>
+                            <p class="text-gray-400">Hinatuan National Comprehensive High School• With Honor, Best in Research and Innovation</p>
+                        </div>
+                        <div class="relative pl-8 border-l-2 border-cyan-500/50">
+                            <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500"></div>
+                            <p class="text-cyan-400 font-semibold">2021-2022</p>
+                            <h4 class="text-xl font-bold mt-1">Junior High School Diploma </h4>
+                            <p class="text-gray-400">Hinatuan National Comprehensive High School • With Honor </p>
+                        </div>
+                        <div class="relative pl-8 border-l-2 border-cyan-500/50">
+                            <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500"></div>
+                            <p class="text-cyan-400 font-semibold">2017-2018</p>
+                            <h4 class="text-xl font-bold mt-1">Elementary School Diploma</h4>
+                            <p class="text-gray-400">Hinatuan South Central Elementary school• With Honor </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-cyan-400 font-semibold mb-2">What I Know</p>
+                <h2 class="text-4xl md:text-5xl font-bold">My <span class="text-gradient">Skills</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass rounded-3xl p-8 fade-in">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-500 to-purple-500 flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Programming Languages</h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>Python</span>
+                                <span class="text-cyan-400">90%</span>
+                            </div>
+                            <div class="skill-bar h-3">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>JavaScript</span>
+                                <span class="text-cyan-400">85%</span>
+                            </div>
+                            <div class="skill-bar h-3">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>Java</span>
+                                <span class="text-cyan-400">75%</span>
+                            </div>
+                            <div class="skill-bar h-3">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>C++</span>
+                                <span class="text-cyan-400">70%</span>
+                            </div>
+                            <div class="skill-bar h-3">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl p-8 fade-in">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-500 to-purple-500 flex items-center justify-center mb-6">
+                        <i class="fas fa-layer-group text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Frameworks & Libraries</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fab fa-react text-2xl text-cyan-400 mb-2 block"></i>
+                            React
+                        </span>
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fab fa-node-js text-2xl text-cyan-400 mb-2 block"></i>
+                            Node.js
+                        </span>
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fas fa-wind text-2xl text-cyan-400 mb-2 block"></i>
+                            Tailwind
+                        </span>
+                       
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fas fa-database text-2xl text-cyan-400 mb-2 block"></i>
+                            Express
+                        </span>
+                        
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl p-8 fade-in">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-r from-cyan-500 to-purple-500 flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">Tools & Technologies</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fab fa-git-alt text-2xl text-cyan-400 mb-2 block"></i>
+                            Git
+                        </span>
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fab fa-docker text-2xl text-cyan-400 mb-2 block"></i>
+                            Docker
+                        </span>
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fas fa-database text-2xl text-cyan-400 mb-2 block"></i>
+                            SQL
+                        </span>
+                        <span class="px-4 py-3 glass rounded-xl text-center flex-1 min-w-[100px]">
+                            <i class="fab fa-figma text-2xl text-cyan-400 mb-2 block"></i>
+                            Figma
+                        </span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-cyan-400 font-semibold mb-2">My Recent Work</p>
+                <h2 class="text-4xl md:text-5xl font-bold">Featured <span class="text-gradient">Projects</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
+                        <img src="image/love1.png" alt="Missing Image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Web Layout & Typography: "Estudyante"</h3>
+                        <p class="text-gray-400 mb-4">A clean HTML and CSS layout featuring a Tagalog poem about student life, 
+                            focusing on foundational semantic structuring and custom typography styling.</p>
+                        <div class="flex gap-3">
+                            <a href="activity1.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                                activity 1
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center">
+                        <img src="image/love2.png" alt="Missing Image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">HTML Lab 2: Playing Guitar</h3>
+                        <p class="text-gray-400 mb-4">A styled HTML and CSS webpage showcasing the personal practice routines, creative benefits, and cognitive advantages of playing the guitar as a hobby.</p>
+                        <div class="flex gap-3">
+                            <a href="activity2.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                                Activity 2
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center">
+                        <img src="image/love3.png" alt="Missing Image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Student Grade Report</h3>
+                        <p class="text-gray-400 mb-4">A structured HTML document demonstrating the use of table headers, body, footers, and column spanning, styled with custom CSS to clearly display academic performance.</p>
+                        <div class="flex gap-3">
+                            <a href="activity3.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                                Activity 3
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-orange-500/20 to-red-500/20 flex items-center justify-center">
+                        <img src="image/love4.png" alt="Weekly Class Schedule">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Weekly Class Schedule</h3>
+                        <p class="text-gray-400 mb-4">A formatted HTML table displaying a weekly academic schedule, featuring styled headers, custom layout dimensions, and a distinct column-spanning row to highlight a lunch break.</p>
+                        <div class="flex gap-3">
+                            <a href="activity4.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                                Activity 4
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-blue-500/20 to-indigo-500/20 flex items-center justify-center">
+                        <img src="image/love5.png" alt="nested-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Nested Tables</h3>
+                        <p class="text-gray-400 mb-4">A structural HTML demonstration of nested tabular data, featuring secondary tables placed within the cells of a primary outer table, styled with custom padding and double-line borders.</p>
+                        <div class="flex gap-3">
+                            <a href="activity5.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                                Activity 5
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-yellow-500/20 to-orange-500/20 flex items-center justify-center">
+                        <img src="image/love6.png" alt="table-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Table Layout</h3>
+                        <p class="text-gray-400 mb-4">An HTML exercise demonstrating structural page layouts using tables, showcasing the combined use of rowspan and colspan attributes alongside CSS to build a multi-section page wireframe.</p>
+                        <div class="flex gap-3">
+                            <a href="activity6.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                               Activity 6
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass rounded-3xl overflow-hidden fade-in">
+                    <div class="h-48 bg-gradient-to-br from-yellow-500/20 to-orange-500/20 flex items-center justify-center">
+                        <img src="image/love7.png" alt="table-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Tabular Presentation of HTML List Types</h3>
+                        <p class="text-gray-400 mb-4">A clean, multi-column HTML grid that categorizes and displays lists. It highlights various bullet patterns (square, circle, none) and numbering schemas (alphabetical, Roman numeral, standard digits) within structured table cells.</p>
+                        <div class="flex gap-3">
+                            <a href="activity7.html" class="btn-primary px-4 py-2 rounded-full text-sm font-semibold">
+                               Activity 7
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-cyan-400 font-semibold mb-2">Get In Touch</p>
+                <h2 class="text-4xl md:text-5xl font-bold">Contact <span class="text-gradient">Me</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-6">Let's Connect</h3>
+                    <p class="text-gray-400 mb-8">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+                        Feel free to reach out!
+                    </p>
+
+                    <div class="space-y-6">
+                        
+                    </div>
+
+                    <div class="mt-10">
+                        <p class="text-gray-400 mb-4">Contact Me</p>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/lovelymaelimbanganon-afk" class="w-12 h-12 glass rounded-xl flex items-center justify-center text-gray-400 hover:text-cyan-400 hover:border-cyan-400 transition-all">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                            <a href="https://m.me/zanchiz.200326" class="w-12 h-12 glass rounded-xl flex items-center justify-center text-gray-400 hover:text-cyan-400 hover:border-cyan-400 transition-all">
+                                <i class="fab fa-facebook text-xl"></i>
+                            </a>
+                            <a href="mailto:lovelymaelimbanganon@gmail.com" class="w-12 h-12 glass rounded-xl flex items-center justify-center text-gray-400 hover:text-cyan-400 hover:border-cyan-400 transition-all">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-400">
+                © 2023 Lovely Mae Limbanganon. Built with <i class="fas fa-heart text-red-500"></i> and lots of coffee.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 btn-primary rounded-full hidden z-50 transition-all">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
